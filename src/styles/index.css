@@ -1,0 +1,72 @@
+/* ===== 设计变量（品牌主题） ===== */
+:root {
+  --bg: #f5f6f8;
+  --card: #ffffff;
+  --border: #e6e8ec;
+  --fg: #1a1d23;
+  --muted: #8a8f99;
+  --primary: #3b5bfd;
+  --primary-light: #eef1fe;
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.05);
+  --shadow-md: 0 8px 24px rgba(16, 24, 40, 0.08);
+
+  /* Element Plus 主题变量覆盖：告别默认"后台蓝" */
+  --el-color-primary: #3b5bfd;
+  --el-color-primary-light-3: #768cfb;
+  --el-color-primary-light-5: #9dadfd;
+  --el-color-primary-light-7: #c4cefe;
+  --el-color-primary-light-8: #d7defe;
+  --el-color-primary-light-9: #eaeffe;
+  --el-color-primary-dark-2: #2f49ca;
+  --el-border-radius-base: 8px;
+  --el-border-radius-small: 6px;
+  --el-text-color-primary: var(--fg);
+  --el-text-color-regular: var(--fg);
+  --el-bg-color: var(--card);
+  --el-fill-color-blank: var(--card);
+  --el-border-color: var(--border);
+  --el-border-color-light: var(--border);
+  --el-border-color-lighter: var(--border);
+}
+
+html.dark {
+  --bg: #0f1115;
+  --card: #171a21;
+  --border: #262b36;
+  --fg: #e6e8ee;
+  --muted: #7d8494;
+  --primary-light: rgba(91, 124, 255, 0.14);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body, #app { height: 100%; }
+
+body {
+  font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+
+/* ===== 路由过渡 ===== */
+.fade-enter-active, .fade-leave-active { transition: opacity 0.15s ease, transform 0.15s ease; }
+.fade-enter-from { opacity: 0; transform: translateY(6px); }
+.fade-leave-to { opacity: 0; }
+
+/* ===== 通用面板 ===== */
+.panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: var(--shadow-sm);
+}
+.panel h3 { font-size: 14px; font-weight: 600; margin-bottom: 12px; }
+
