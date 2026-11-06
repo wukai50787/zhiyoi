@@ -144,7 +144,7 @@ onMounted(() => {
 </template>
 
 <style scoped>
-.tool-page { max-width: 1080px; }
+.tool-page { width: 100%; }
 .tool-head { display: flex; align-items: center; gap: 14px; margin: 8px 0 20px; }
 .tile {
   width: 42px;
