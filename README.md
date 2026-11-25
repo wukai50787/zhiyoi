@@ -2,7 +2,7 @@
 
 基于 Vue 3 + TypeScript + Element Plus 的实用工具箱，共 44 个工具。除「IP 归属地查询 / 汇率更新 / 意见反馈」外，所有功能纯前端本地计算，数据不出浏览器。
 
-演示站点: https://tools.xwutx.cn
+演示站点: https://tools.zhiyoi.cn
 
 ## 技术栈
 
